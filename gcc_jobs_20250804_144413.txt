@@ -1,0 +1,78 @@
+
+[36m[1m========================================================================================================================
+🚀 LATEST TECH JOBS FROM GCC COMPANIES IN BENGALURU 🚀
+Posted < 30 minutes ago | Scraped at: 2025-08-04 14:44:13
+Total Jobs Found: 17
+========================================================================================================================[0m
+
++--------------+---------------+--------------------------+--------------+----------+---------------+---------------------------+-----------------------------------------+----------------+
+| Company      | HQ Location   | Job Title                | Experience   | Skills   | Posted Time   | Application Link          | Job Description Summary                 | Salary Range   |
++==============+===============+==========================+==============+==========+===============+===========================+=========================================+================+
+| Google       | USA           | Software Engineer III,   | N/A          | N/A      | 1 minute ago  | https://in.linkedin.com/j | Note: By applying to this position you  | N/A            |
+|              |               | Google Cloud             |              |          |               | obs/view/software-        | will have an opportunity to share your  |                |
+|              |               |                          |              |          |               | enginee...                | preferred working loca...               |                |
++--------------+---------------+--------------------------+--------------+----------+---------------+---------------------------+-----------------------------------------+----------------+
+| Google       | USA           | Software Engineer III,   | N/A          | N/A      | 1 minute ago  | https://in.linkedin.com/j | Note: By applying to this position you  | N/A            |
+|              |               | Google Cloud             |              |          |               | obs/view/software-        | will have an opportunity to share your  |                |
+|              |               |                          |              |          |               | enginee...                | preferred working loca...               |                |
++--------------+---------------+--------------------------+--------------+----------+---------------+---------------------------+-----------------------------------------+----------------+
+| Google       | USA           | Software Engineer III,   | N/A          | N/A      | 1 minute ago  | https://in.linkedin.com/j | Note: By applying to this position you  | N/A            |
+|              |               | Google Cloud             |              |          |               | obs/view/software-        | will have an opportunity to share your  |                |
+|              |               |                          |              |          |               | enginee...                | preferred working loca...               |                |
++--------------+---------------+--------------------------+--------------+----------+---------------+---------------------------+-----------------------------------------+----------------+
+| Accenture    | Ireland       | AI / ML Engineer         | N/A          | ML, AI   | 19 minutes    | https://in.linkedin.com/j | Project Role :AI / ML EngineerProject   | N/A            |
+| services Pvt |               |                          |              |          | ago           | obs/view/ai-ml-           | Role Description :Develops applications |                |
+| Ltd          |               |                          |              |          |               | engineer-a...             | and systems that utili...               |                |
++--------------+---------------+--------------------------+--------------+----------+---------------+---------------------------+-----------------------------------------+----------------+
+| Accenture    | Ireland       | AI / ML Engineer         | N/A          | ML, AI   | 19 minutes    | https://in.linkedin.com/j | Project Role :AI / ML EngineerProject   | N/A            |
+| services Pvt |               |                          |              |          | ago           | obs/view/ai-ml-           | Role Description :Develops applications |                |
+| Ltd          |               |                          |              |          |               | engineer-a...             | and systems that utili...               |                |
++--------------+---------------+--------------------------+--------------+----------+---------------+---------------------------+-----------------------------------------+----------------+
+| Accenture    | Ireland       | AI / ML Engineer         | N/A          | ML, AI   | 19 minutes    | https://in.linkedin.com/j | Project Role :AI / ML EngineerProject   | N/A            |
+| services Pvt |               |                          |              |          | ago           | obs/view/ai-ml-           | Role Description :Develops applications |                |
+| Ltd          |               |                          |              |          |               | engineer-a...             | and systems that utili...               |                |
++--------------+---------------+--------------------------+--------------+----------+---------------+---------------------------+-----------------------------------------+----------------+
+| Accenture    | Ireland       | Test Automation Engineer | N/A          | N/A      | 20 minutes    | https://in.linkedin.com/j | N/A                                     | N/A            |
+| services Pvt |               |                          |              |          | ago           | obs/view/test-            |                                         |                |
+| Ltd          |               |                          |              |          |               | automation-...            |                                         |                |
++--------------+---------------+--------------------------+--------------+----------+---------------+---------------------------+-----------------------------------------+----------------+
+| Accenture    | Ireland       | Test Automation Engineer | N/A          | N/A      | 20 minutes    | https://in.linkedin.com/j | Project Role :Test Automation           | N/A            |
+| services Pvt |               |                          |              |          | ago           | obs/view/test-            | EngineerProject Role Description :Use   |                |
+| Ltd          |               |                          |              |          |               | automation-...            | quality processes, automation to...     |                |
++--------------+---------------+--------------------------+--------------+----------+---------------+---------------------------+-----------------------------------------+----------------+
+| Accenture    | Ireland       | Test Automation Engineer | N/A          | N/A      | 21 minutes    | https://in.linkedin.com/j | Project Role :Test Automation           | N/A            |
+| services Pvt |               |                          |              |          | ago           | obs/view/test-            | EngineerProject Role Description :Use   |                |
+| Ltd          |               |                          |              |          |               | automation-...            | quality processes, automation to...     |                |
++--------------+---------------+--------------------------+--------------+----------+---------------+---------------------------+-----------------------------------------+----------------+
+| Accenture    | Ireland       | Test Automation Engineer | N/A          | N/A      | 20 minutes    | https://in.linkedin.com/j | Project Role :Test Automation           | N/A            |
+| services Pvt |               |                          |              |          | ago           | obs/view/test-            | EngineerProject Role Description :Use   |                |
+| Ltd          |               |                          |              |          |               | automation-...            | quality processes, automation to...     |                |
++--------------+---------------+--------------------------+--------------+----------+---------------+---------------------------+-----------------------------------------+----------------+
+| Accenture    | Ireland       | Test Automation Engineer | N/A          | N/A      | 20 minutes    | https://in.linkedin.com/j | Project Role :Test Automation           | N/A            |
+| services Pvt |               |                          |              |          | ago           | obs/view/test-            | EngineerProject Role Description :Use   |                |
+| Ltd          |               |                          |              |          |               | automation-...            | quality processes, automation to...     |                |
++--------------+---------------+--------------------------+--------------+----------+---------------+---------------------------+-----------------------------------------+----------------+
+| Accenture    | Ireland       | Test Automation Engineer | N/A          | N/A      | 20 minutes    | https://in.linkedin.com/j | Project Role :Test Automation           | N/A            |
+| services Pvt |               |                          |              |          | ago           | obs/view/test-            | EngineerProject Role Description :Use   |                |
+| Ltd          |               |                          |              |          |               | automation-...            | quality processes, automation to...     |                |
++--------------+---------------+--------------------------+--------------+----------+---------------+---------------------------+-----------------------------------------+----------------+
+| Accenture    | Ireland       | Test Automation Engineer | N/A          | N/A      | 20 minutes    | https://in.linkedin.com/j | Project Role :Test Automation           | N/A            |
+| services Pvt |               |                          |              |          | ago           | obs/view/test-            | EngineerProject Role Description :Use   |                |
+| Ltd          |               |                          |              |          |               | automation-...            | quality processes, automation to...     |                |
++--------------+---------------+--------------------------+--------------+----------+---------------+---------------------------+-----------------------------------------+----------------+
+| Accenture    | Ireland       | Test Automation Engineer | N/A          | N/A      | 21 minutes    | https://in.linkedin.com/j | Project Role :Test Automation           | N/A            |
+| services Pvt |               |                          |              |          | ago           | obs/view/test-            | EngineerProject Role Description :Use   |                |
+| Ltd          |               |                          |              |          |               | automation-...            | quality processes, automation to...     |                |
++--------------+---------------+--------------------------+--------------+----------+---------------+---------------------------+-----------------------------------------+----------------+
+| Accenture    | Ireland       | Test Automation Engineer | N/A          | N/A      | 20 minutes    | https://in.linkedin.com/j | Project Role :Test Automation           | N/A            |
+| services Pvt |               |                          |              |          | ago           | obs/view/test-            | EngineerProject Role Description :Use   |                |
+| Ltd          |               |                          |              |          |               | automation-...            | quality processes, automation to...     |                |
++--------------+---------------+--------------------------+--------------+----------+---------------+---------------------------+-----------------------------------------+----------------+
+| Accenture    | Ireland       | Test Automation Engineer | N/A          | N/A      | 20 minutes    | https://in.linkedin.com/j | Project Role :Test Automation           | N/A            |
+| services Pvt |               |                          |              |          | ago           | obs/view/test-            | EngineerProject Role Description :Use   |                |
+| Ltd          |               |                          |              |          |               | automation-...            | quality processes, automation to...     |                |
++--------------+---------------+--------------------------+--------------+----------+---------------+---------------------------+-----------------------------------------+----------------+
+| Accenture    | Ireland       | Test Automation Engineer | N/A          | N/A      | 20 minutes    | https://in.linkedin.com/j | Project Role :Test Automation           | N/A            |
+| services Pvt |               |                          |              |          | ago           | obs/view/test-            | EngineerProject Role Description :Use   |                |
+| Ltd          |               |                          |              |          |               | automation-...            | quality processes, automation to...     |                |
++--------------+---------------+--------------------------+--------------+----------+---------------+---------------------------+-----------------------------------------+----------------+

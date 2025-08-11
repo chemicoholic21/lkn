@@ -1,0 +1,22 @@
+
+[36m[1m========================================================================================================================
+🚀 LATEST TECH JOBS FROM GCC COMPANIES IN BENGALURU 🚀
+Posted < 30 minutes ago | Scraped at: 2025-08-04 13:36:27
+Total Jobs Found: 3
+========================================================================================================================[0m
+
++---------------+---------------+------------------------+--------------+----------+---------------+---------------------------+---------------------------------------+----------------+
+| Company       | HQ Location   | Job Title              | Experience   | Skills   | Posted Time   | Application Link          | Job Description Summary               | Salary Range   |
++===============+===============+========================+==============+==========+===============+===========================+=======================================+================+
+| Orange Health | USA           | Software Engineer II - | N/A          | N/A      | 27 minutes    | https://in.linkedin.com/j | About The CompanyOrange Health is     | N/A            |
+| Labs          |               | React Native Developer |              |          | ago           | obs/view/software-        | India’s leading on-demand diagnostics |                |
+|               |               |                        |              |          |               | enginee...                | lab for urban Indian consume...       |                |
++---------------+---------------+------------------------+--------------+----------+---------------+---------------------------+---------------------------------------+----------------+
+| Orange Health | USA           | Software Engineer II - | N/A          | N/A      | 28 minutes    | https://in.linkedin.com/j | About The CompanyOrange Health is     | N/A            |
+| Labs          |               | React Native Developer |              |          | ago           | obs/view/software-        | India’s leading on-demand diagnostics |                |
+|               |               |                        |              |          |               | enginee...                | lab for urban Indian consume...       |                |
++---------------+---------------+------------------------+--------------+----------+---------------+---------------------------+---------------------------------------+----------------+
+| Orange Health | USA           | Software Engineer II - | N/A          | N/A      | 28 minutes    | https://in.linkedin.com/j | About The CompanyOrange Health is     | N/A            |
+| Labs          |               | React Native Developer |              |          | ago           | obs/view/software-        | India’s leading on-demand diagnostics |                |
+|               |               |                        |              |          |               | enginee...                | lab for urban Indian consume...       |                |
++---------------+---------------+------------------------+--------------+----------+---------------+---------------------------+---------------------------------------+----------------+
